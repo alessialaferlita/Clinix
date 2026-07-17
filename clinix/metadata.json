@@ -1,0 +1,6 @@
+{
+  "name": "H-Care Connect",
+  "description": "Piattaforma full-stack enterprise per fisioterapisti e logopedisti. Gestione pazienti, piani terapeutici con AI (Gemini), e monitoraggio clinico (VAS scale).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
